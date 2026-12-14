@@ -67,8 +67,9 @@ The full **Security Header Auditor** ships with a severity-graded report,
 baseline diffing for continuous monitoring, and batch hardening guides — plus
 50+ more dev/security CLI tools in the catalog:
 
-- Full catalog (Security Header Auditor + 50 more tools) → <https://qiliang.gumroad.com>
-- More free tools & write-ups → <https://agentechip.com>
+- **[Security Header Auditor (full, $19)](https://qiliang.gumroad.com/l/epmlii)** — severity-graded report, baseline diffing & batch hardening guides
+- **[Cert Sentinel](https://qiliang.gumroad.com/l/scndto)** & **[Env Drift Detector](https://qiliang.gumroad.com/l/pgsxer)** — pair with TLS expiry & .env checks
+- **Full catalog (65+ zero-dependency tools)** → <https://qiliang.gumroad.com>
 
 ## License
 
